@@ -14,7 +14,7 @@
 ## TikTok
 نیا سال شکوے سے نہیں، شکر سے شروع کرو 🤲
 2026 کی ایک نعمت کمنٹ میں لکھو، اور ساتھ الحمدللہ ❤️
-#alhamdulillah #2027 #newyear2027 #urdu #dubai
+#munirlovedubai #urdu #alhamdulillah #newyear2027 #shukar
 
 ## YouTube Shorts
 **ٹائٹل:** نیا سال شروع کرنے سے پہلے یہ ضرور سن لو 🤲 | Alhamdulillah 2027 #shorts
@@ -24,7 +24,7 @@
 
 آپ 2026 کی کس نعمت پر شکر گزار ہیں؟ کمنٹ میں لکھیں، اور یہ ویڈیو کسی اپنے کو بھیجیں۔
 
-#alhamdulillah #newyear2027 #urdushorts #shukar #dubai
+#munirlovedubai #urdu #alhamdulillah #newyear2027 #shukar
 
 **پِن کمنٹ:** الحمدللہ 🤲 آپ 2026 کی کس نعمت پر سب سے زیادہ شکر گزار ہیں؟
 
